@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="title">
+  <title id="title">chenran1-Yara · A little rocket exploring the night sky</title>
+  <defs>
+    <radialGradient id="sky" cx=".50" cy="1.2" r=".92">
+      <stop stop-color="#984be2"/><stop offset=".34" stop-color="#34258a"/><stop offset=".7" stop-color="#141743"/><stop offset="1" stop-color="#090e29"/>
+    </radialGradient>
+    <linearGradient id="planet" x2=".35" y2="1">
+      <stop stop-color="#ffeca4"/><stop offset=".35" stop-color="#ffac65"/><stop offset=".66" stop-color="#fb6689"/><stop offset="1" stop-color="#a143bd"/>
+    </linearGradient>
+    <linearGradient id="trail" x2="1" y2="0">
+      <stop stop-color="#558fff" stop-opacity="0"/><stop offset="1" stop-color="#6ffafa"/>
+    </linearGradient>
+    <pattern id="stars" width="227" height="141" patternUnits="userSpaceOnUse">
+      <path d="M10 94h3v3h-3zM150 124h2v2h-2zM87 13h2v2h-2zM212 56h2v2h-2zM47 39h3v3h-3zM85 78h1v1h-1zM171 63h3v3h-3zM125 43h1v1h-1zM139 101h2v2h-2zM74 118h2v2h-2zM199 14h1v1h-1z" fill="#bee3ff" opacity=".58"/>
+    </pattern>
+    <path id="spark" d="M-9 0h6v-3h2v-6h2v6h2v2h6v2H3v2H1v6h-2V3h-2V1h-6Z"/>
+    <g id="traces" fill="none" stroke="#f6b85f" stroke-width="2.3">
+      <path d="M0 24h38l24 24h25M0 36h32l31 31M0 49h28l17 17v25M0 73h16l14 14v32l-12 12H0M0 161h21l23-23v-22M0 178h22l32-32h13M0 198h20l23-23h23l13-13h21M0 210h28l21-21h34"/>
+      <g fill="#101333">
+        <circle cx="91" cy="48" r="4"/><circle cx="66" cy="70" r="4"/><circle cx="45" cy="95" r="4"/>
+        <circle cx="44" cy="112" r="4"/><circle cx="71" cy="146" r="4"/><circle cx="104" cy="162" r="4"/>
+        <circle cx="87" cy="189" r="4"/>
+      </g>
+    </g>
+    <clipPath id="disc"><circle r="53"/></clipPath>
+    <style>
+      .float {animation:float 5s ease-in-out infinite}
+      .pulse {animation:blink 3.5s ease-in-out infinite}
+      @keyframes float {50% {transform:translateY(-7px)}}
+      @keyframes blink {50% {opacity:.24}}
+      @media(prefers-reduced-motion:reduce){.float,.pulse{animation:none}}
+    </style>
+  </defs>
+  <rect width="1000" height="244" fill="url(#sky)"/>
+  <rect width="1000" height="244" fill="url(#stars)"/>
+  <use xlink:href="#traces" opacity=".75"/>
+  <use xlink:href="#traces" transform="translate(1000 0) scale(-1 1)" opacity=".75"/>
+  <g fill="#85faff" class="pulse">
+    <use xlink:href="#spark" x="236" y="57"/><use xlink:href="#spark" x="723" y="167"/>
+    <use xlink:href="#spark" x="635" y="39"/><use xlink:href="#spark" x="893" y="125"/>
+  </g>
+  <g fill="#ffe894">
+    <use xlink:href="#spark" x="106" y="84"/><use xlink:href="#spark" x="746" y="67"/>
+    <use xlink:href="#spark" x="278" y="174"/><use xlink:href="#spark" x="918" y="38"/>
+  </g>
+  <path fill="url(#trail)" d="M287 61l98-37 4 2-2 3Z M675 80l49-23 3 2Z M577 194l69-25 3 3Z"/>
+  <g transform="translate(160 111) rotate(-23)">
+    <ellipse rx="94" ry="19" fill="none" stroke="#b7e4ff" stroke-width="6"/>
+    <circle r="53" fill="url(#planet)"/>
+    <g clip-path="url(#disc)">
+      <path d="M-53-26H55M-58-14H45M-44 27H42" stroke="#ffd388" stroke-width="5" opacity=".53"/>
+      <path d="M4-60Q72 2-39 47L77 66V-49Z" fill="#691985" opacity=".24"/>
+    </g>
+    <path d="M-94 0a94 19 0 0 0 188 0" fill="none" stroke="#eef9ff" stroke-width="6"/>
+    <path d="M-84 11a93 19 0 0 0 168 0" fill="none" stroke="#7b9fff" stroke-width="2"/>
+  </g>
+  <g class="float">
+    <g transform="translate(847 99) rotate(38)">
+      <path d="M-15 49Q-18 72 0 110Q18 69 15 49Z" fill="#fb5082"/>
+      <path d="M-9 49Q-11 68 0 87Q11 68 9 49Z" fill="#ffdf7e"/>
+      <path d="M0-5Q-48 5-43 57L0 32L43 57Q49 5 0-5" fill="#ff5c75"/>
+      <path d="M-15 54h30l5-16h-40Z" fill="#7684dc"/>
+      <path d="M0-73Q-40-35-19 41H19Q40-35 0-73" fill="#eefaff"/>
+      <path d="M0-73Q21-29 4 41H19Q40-35 0-73" fill="#9ec6ff"/>
+      <path d="M0-73Q-14-60-20-39H20Q14-60 0-73" fill="#ff637c"/>
+      <circle r="15" cy="-12" fill="#172253"/><circle r="10" cy="-12" fill="#47e5ed"/>
+      <path d="M-6-12l6-6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0 12Q-9 21 0 53Q9 21 0 12" fill="#fa536d"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-weight="bold">
+    <text x="500" y="64" fill="#7af8ed" font-size="18" letter-spacing="5">&lt; HELLO WORLD /&gt;</text>
+    <text x="500" y="138" fill="#6554cb" font-size="60">chenran1-Yara</text>
+    <text x="500" y="133" fill="#fff" font-size="60">chenran1-Yara</text>
+    <text x="500" y="176" fill="#c9d5ff" font-size="18" letter-spacing="4">OPEN SOURCE</text>
+  </g>
+  <path fill="#5544b6" d="M0 234l80-19 47 4 64-22 75 25 52-13 50 17 70-17 70 10 48-6 62 6 62-16 63 18 57-20 59 7 36-6 65 21v21H0Z"/>
+  <path fill="#23245e" d="M0 223l82-17 54 15 72-11 75 18 66-6 75 7 95-10 61 11 91-15 50 8 76-11 40 13 61-17 102 7v29H0Z"/>
+  <path fill="#0c102d" d="M0 214l64 14 58-5 45 10 70-12 71 15 67-10 65 9 70-8 58 10 87-10 44 6 81-12 37 7 71-9 48 6 64-15v34H0Z"/>
+</svg>

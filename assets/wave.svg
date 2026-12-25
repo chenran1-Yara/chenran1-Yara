@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="66" viewBox="0 0 1000 66">
+  <defs>
+    <linearGradient id="dawn">
+      <stop stop-color="#ac82ea"/><stop offset=".55" stop-color="#7485ee"/><stop offset="1" stop-color="#44cde5"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#dawn)">
+    <path opacity=".48" d="M0 0H1000V47Q785 77 500 32T0 47Z">
+      <animate attributeName="d" dur="13s" repeatCount="indefinite" values="M0 0H1000V47Q785 77 500 32T0 47Z;M0 0H1000V19Q745 1 500 42T0 24Z;M0 0H1000V47Q785 77 500 32T0 47Z"/>
+    </path>
+    <path opacity=".75" d="M0 0H1000V19Q700 6 500 42T0 22Z">
+      <animate attributeName="d" dur="17s" repeatCount="indefinite" values="M0 0H1000V19Q700 6 500 42T0 22Z;M0 0H1000V40Q690 70 500 29T0 42Z;M0 0H1000V19Q700 6 500 42T0 22Z"/>
+    </path>
+  </g>
+</svg>
